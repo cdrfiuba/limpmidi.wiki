@@ -1,0 +1,26 @@
+## Initial references
+
+### FDD Pinout
+
+http://pinouts.ru/HD/InternalDisk_pinout.shtml
+
+### Tutorials
+
+http://stepbystepprojects.co.uk/musical_floppy_drive.htm
+
+http://www.instructables.com/id/How-to-Make-Musical-Floppy-Drives
+
+### Similar projects
+
+**Moppy**
+
+https://www.youtube.com/watch?v=w6tuMn5sPyM
+
+https://github.com/SammyIAm/Moppy
+
+
+**Moppy adaptation**
+
+https://www.youtube.com/watch?v=KqCLeRHehP4
+
+https://github.com/miguelduarte42/Moppy/tree/keyboard
