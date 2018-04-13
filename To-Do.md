@@ -1,6 +1,5 @@
 ### Pendiente
 * probar mútiples FD, pensar cómo hacerlo en placa robusta
-* agregar notas faltantes a `printCurrentNote`
 * empezar siempre con el motor adelante?
 * en `live_player`, ver historial de serial inputs
 * en `live_player`, ver más grande los comandos
@@ -9,3 +8,4 @@
 
 ### Listo
 * terminar de arreglar el `PlayNotes`, controlando que lo que está en `loop()` no se dispare más de una vez por nota (quizás con un `lastNoteListIndex`)
+* agregar notas faltantes a `printCurrentNote`
