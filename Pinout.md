@@ -1,18 +1,20 @@
 # Pinout
-## Floppy Drive
+## Floppy Drive male pins
 ```
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||
 ||02|04|06|08|10|12|14|16|18|20|22|24|26|28|30|32|34||
 ||01|##|05|07|09|11|13|15|17|19|21|23|25|27|29|31|33||
 ||||||||||||||||||||||||||--||||||||||||||||||||||||||
 ```
+(this is the view from the back of the Floppy Drive)
+(the cable is reversed horizontally)
 ## Normal FDD cable with reversed center
 ```
 01 -> 01
 02 -> 02
-03 -> (blocked)
+03 -> (blocked in FD)
 04 -> 04
-05 -> 03
+05 -> (blocked in cable)
 06 -> 06
 07 -> 07
 08 -> 08
