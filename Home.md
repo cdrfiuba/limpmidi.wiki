@@ -10,6 +10,8 @@ http://stepbystepprojects.co.uk/musical_floppy_drive.htm
 
 http://www.instructables.com/id/How-to-Make-Musical-Floppy-Drives
 
+http://www.epanorama.net/circuits/diskstepper.html
+
 ### Similar projects
 
 **Moppy**
