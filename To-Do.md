@@ -1,7 +1,8 @@
 ### Pendiente
-* en `live_player`, ver historial de serial inputs
-* (quizás) con `nextPeriod`, hacer slides con parámetro en ms
+* en `live_player`, ver historial de serial inputs.
+* (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * polifonía multi floppy: múltiples notas activas se mandan a los floppies disponibles, siempre en orden, para que la elección de floppy sea determinística.
+* vibrato al mantener una nota por cierto tiempo.
 
 ### Listo
 * en `live_player`, ver más grande los comandos
