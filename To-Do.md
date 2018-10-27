@@ -2,7 +2,6 @@
 * en `live_player`, ver historial de serial inputs.
 * (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * vibrato al mantener una nota por cierto tiempo.
-* probar un pulso a frecuencia B4 (o superior) en el pin DIRECTION para poder compartir el pin entre todos los floppies.
 
 ### Listo
 * en `live_player`, ver más grande los comandos
