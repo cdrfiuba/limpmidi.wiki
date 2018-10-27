@@ -2,6 +2,7 @@
 * en `live_player`, ver historial de serial inputs.
 * (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * vibrato al mantener una nota por cierto tiempo.
+* permitir programar por serie la lista de notas `NOTE_LIST` para el `autoPlay`.
 
 ### Listo
 * en `live_player`, ver más grande los comandos
