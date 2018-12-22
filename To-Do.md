@@ -3,7 +3,8 @@
 * (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * vibrato al mantener una nota por cierto tiempo.
 * permitir programar por serie la lista de notas `NOTE_LIST` para el `autoPlay`.
-* incorporar [MIDI](https://github.com/FortySevenEffects/arduino_midi_library/).
+* incorporar [MIDI en Arduino](https://github.com/FortySevenEffects/arduino_midi_library/).
+* incorporar MIDI en Python. Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi).
 
 ### Listo
 * en `live_player`, ver más grande los comandos
