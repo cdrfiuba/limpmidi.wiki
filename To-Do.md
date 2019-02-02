@@ -6,6 +6,11 @@
 * incorporar [MIDI en Arduino](https://github.com/FortySevenEffects/arduino_midi_library/).
 * incorporar MIDI en Python. Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi).
 
+temp links:  
+https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-midi-output-using-an-arduino/  
+http://www.nickbester.com/midi-control-using-arduino/  
+http://www.varal.org/ttymidi/  
+
 ### Listo
 * en `live_player`, ver más grande los comandos
 * arreglar el note off (usando, además de un `currentPeriod`, un `nextPeriod`)
