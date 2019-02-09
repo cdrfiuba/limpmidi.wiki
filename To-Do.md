@@ -10,6 +10,8 @@ temp links:
 https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-midi-output-using-an-arduino/  
 http://www.nickbester.com/midi-control-using-arduino/  
 http://www.varal.org/ttymidi/  
+https://github.com/tttapa/MIDI_controller  
+https://github.com/arduino-libraries/MIDIUSB  
 
 ### Listo
 * en `live_player`, ver más grande los comandos
