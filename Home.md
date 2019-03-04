@@ -30,3 +30,7 @@ https://github.com/miguelduarte42/Moppy/tree/keyboard
 **Floppotron**
 
 http://silent.org.pl/home/2016/07/06/return-of-the-floppies/
+
+**Digital Organ (Phantom of the Floppera)**
+
+http://georgewhiteside.net/projects/diskette-organ/
