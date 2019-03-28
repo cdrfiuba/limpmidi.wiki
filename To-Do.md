@@ -3,8 +3,8 @@
 * (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * vibrato al mantener una nota por cierto tiempo.
 * permitir programar por serie la lista de notas `NOTE_LIST` para el `autoPlay`.
-* incorporar [MIDI en Arduino](https://github.com/FortySevenEffects/arduino_midi_library/).
 * incorporar MIDI en Python. Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi).
+* en `live_player`, permitir cambiar propiedad de una nota usando CTRL, SHIFT, ALT, o alguna otra combinación.
 
 temp links:  
 https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-midi-output-using-an-arduino/  
@@ -21,3 +21,4 @@ https://github.com/arduino-libraries/MIDIUSB
 * terminar de arreglar el `PlayNotes`, controlando que lo que está en `loop()` no se dispare más de una vez por nota (quizás con un `lastNoteListIndex`)
 * agregar notas faltantes a `printCurrentNote`
 * polifonía multi floppy: múltiples notas activas se mandan a los floppies disponibles, siempre en orden, para que la elección de floppy sea determinística.
+* incorporar [MIDI en Arduino](https://github.com/FortySevenEffects/arduino_midi_library/) con [MIDIUSB](https://github.com/arduino-libraries/MIDIUSB).
