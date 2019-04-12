@@ -14,6 +14,7 @@ https://github.com/tttapa/MIDI_controller
 https://github.com/munshkr/picopico  
 https://github.com/blakelivingston/DuinoTune  
 http://www.technoblogy.com/show?Q7H  
+https://web.archive.org/web/20171005230321/http://pighixxx.com/leonardopdf.pdf  
 
 ### Listo
 * en `live_player`, ver más grande los comandos
