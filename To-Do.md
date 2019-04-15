@@ -6,6 +6,7 @@
 * incorporar MIDI en Python. Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi).
 * en `live_player`, permitir cambiar propiedad de una nota usando CTRL, SHIFT, ALT, o alguna otra combinación.
 * probar simular volumen con cantidad de movimiento, y/o con múltiples floppies asignados en tiempo real (quizás usar un segundo floppy para velocities más altos)
+* modo performance: comandos especiales para cambiar patrones rítmicos y de acordes.
 
 temp links:  
 https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-midi-output-using-an-arduino/  
