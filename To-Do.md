@@ -3,7 +3,7 @@
 * (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * vibrato al mantener una nota por cierto tiempo.
 * permitir programar por serie la lista de notas `NOTE_LIST` para el `autoPlay`.
-* incorporar MIDI en Python. Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi).
+* incorporar MIDI en Python. Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi). Probar pygame midi directo, o [py-midi](https://github.com/edouardtheron/py-midi) (sólo Python3).
 * en `live_player`, permitir cambiar propiedad de una nota usando CTRL, SHIFT, ALT, o alguna otra combinación.
 * probar simular volumen con cantidad de movimiento, y/o con múltiples floppies asignados en tiempo real (quizás usar un segundo floppy para velocities más altos)
 * modo performance: comandos especiales para cambiar patrones rítmicos y de acordes.
