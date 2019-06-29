@@ -26,3 +26,4 @@ https://web.archive.org/web/20171005230321/http://pighixxx.com/leonardopdf.pdf
 * agregar notas faltantes a `printCurrentNote`
 * polifonía multi floppy: múltiples notas activas se mandan a los floppies disponibles, siempre en orden, para que la elección de floppy sea determinística.
 * incorporar [MIDI en Arduino](https://github.com/FortySevenEffects/arduino_midi_library/) con [MIDIUSB](https://github.com/arduino-libraries/MIDIUSB).
+* Arreglado midi usando: https://askubuntu.com/a/1039003
