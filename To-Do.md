@@ -3,7 +3,6 @@
 * (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * vibrato al mantener una nota por cierto tiempo.
 * permitir programar por serie la lista de notas `NOTE_LIST` para el `autoPlay`.
-* incorporar MIDI en Python. Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi). Probar pygame midi directo, o [py-midi](https://github.com/edouardtheron/py-midi) (sólo Python3).
 * en `live_player`, permitir cambiar propiedad de una nota usando CTRL, SHIFT, ALT, o alguna otra combinación.
 * probar simular volumen con cantidad de movimiento, y/o con múltiples floppies asignados en tiempo real (quizás usar un segundo floppy para velocities más altos)
 * modo performance: comandos especiales para cambiar patrones rítmicos y de acordes.
@@ -27,3 +26,4 @@ https://web.archive.org/web/20171005230321/http://pighixxx.com/leonardopdf.pdf
 * polifonía multi floppy: múltiples notas activas se mandan a los floppies disponibles, siempre en orden, para que la elección de floppy sea determinística.
 * incorporar [MIDI en Arduino](https://github.com/FortySevenEffects/arduino_midi_library/) con [MIDIUSB](https://github.com/arduino-libraries/MIDIUSB).
 * Arreglado midi usando: https://askubuntu.com/a/1039003
+* incorporar MIDI en Python (usado PyGame). Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi). Probar pygame midi directo, o [py-midi](https://github.com/edouardtheron/py-midi) (sólo Python3).
