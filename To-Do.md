@@ -15,6 +15,8 @@ https://github.com/munshkr/picopico
 https://github.com/blakelivingston/DuinoTune  
 http://www.technoblogy.com/show?Q7H  
 https://web.archive.org/web/20171005230321/http://pighixxx.com/leonardopdf.pdf  
+https://stackoverflow.com/questions/17553543/pyserial-non-blocking-read-loop  
+https://stackoverflow.com/questions/21666106/using-serial-port-in-python3-asyncio  
 
 ### Listo
 * en `live_player`, ver más grande los comandos
