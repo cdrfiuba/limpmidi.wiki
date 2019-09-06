@@ -1,5 +1,7 @@
 ### Pendiente
-* en `live_player`, ver historial de serial inputs.
+* en `live_player`, en modo midi, implementar comandos especiales del modo serial usando SysEx.
+* implementar múltiples CYCLE_PERIOD y sus respectivas notas para hacer notas más altas. Quizás modo doble digitalWrite para ganar una octava en los altos.
+* en input midi, distinguir modos "reproducción de archivo MIDI" a "modo performance", y distinguir modos monofónico y polifónico.
 * (quizás) con `nextPeriod`, hacer slides con parámetro en ms.
 * vibrato al mantener una nota por cierto tiempo.
 * permitir programar por serie la lista de notas `NOTE_LIST` para el `autoPlay`.
@@ -29,3 +31,4 @@ https://stackoverflow.com/questions/21666106/using-serial-port-in-python3-asynci
 * incorporar [MIDI en Arduino](https://github.com/FortySevenEffects/arduino_midi_library/) con [MIDIUSB](https://github.com/arduino-libraries/MIDIUSB).
 * Arreglado midi usando: https://askubuntu.com/a/1039003
 * incorporar MIDI en Python (usado PyGame). Usando [mido](https://mido.readthedocs.io/en/latest/) o [python-midi](https://github.com/vishnubob/python-midi). Probar pygame midi directo, o [py-midi](https://github.com/edouardtheron/py-midi) (sólo Python3).
+* en `live_player`, ver historial de serial inputs.
